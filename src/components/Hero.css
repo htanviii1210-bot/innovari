@@ -1,0 +1,327 @@
+.hero{
+    position:relative;
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    overflow:hidden;
+}
+
+.hero-image{
+    position:absolute;
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+}
+
+.overlay{
+    position:absolute;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(11,15,20,0.75);
+
+    z-index:1;
+}
+
+.hero-content{
+    position:relative;
+
+    z-index:2;
+
+    text-align:center;
+}
+
+.hero h2{
+    color:white;
+
+    font-size:4rem;
+
+    font-weight:300;
+
+    margin-bottom:10px;
+}
+
+.main-title{
+
+    font-size:10rem;
+
+    font-weight:900;
+
+    background:linear-gradient(
+    90deg,
+    #FF8A00,
+    #2DBE60);
+
+    -webkit-background-clip:text;
+
+    color:transparent;
+
+    text-shadow:
+    0 0 20px rgba(255,138,0,0.4);
+}
+
+.reflection{
+
+    font-size:10rem;
+
+    font-weight:900;
+
+    transform:scaleY(-1);
+
+    opacity:0.1;
+
+    filter:blur(3px);
+
+    margin-top:-40px;
+
+    background:linear-gradient(
+    90deg,
+    #FF8A00,
+    #2DBE60);
+
+    -webkit-background-clip:text;
+
+    color:transparent;
+}
+
+.hero p{
+
+    color:#E5E5E5;
+
+    font-size:1.3rem;
+
+    margin-top:25px;
+
+    letter-spacing:1px;
+}
+
+.hero-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    margin-top:40px;
+}
+
+.orange-btn,
+.green-btn{
+
+    border:none;
+
+    padding:18px 35px;
+
+    border-radius:40px;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:1rem;
+
+    transition:0.3s;
+}
+
+.orange-btn{
+
+    background:#FF8A00;
+}
+
+.green-btn{
+
+    background:#2DBE60;
+}
+
+.orange-btn:hover,
+.green-btn:hover{
+
+    transform:translateY(-8px);
+}
+.quote{
+margin-top:40px;
+font-style:italic;
+letter-spacing:3px;
+color:#B0B0B0;
+}
+.quote{
+margin-top:40px;
+font-size:1.2rem;
+font-style:italic;
+letter-spacing:3px;
+color:#B0B0B0;
+}
+@keyframes float{
+
+0%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-12px);
+}
+
+100%{
+transform:translateY(0);
+}
+
+}
+
+.title-container{
+animation:float 4s ease-in-out infinite;
+}
+@keyframes float {
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-15px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+
+}
+
+.title-container{
+    animation:float 4s ease-in-out infinite;
+}
+.hero{
+
+background:
+linear-gradient(
+135deg,
+#0B0F14,
+#101722);
+
+overflow:hidden;
+}
+@keyframes float{
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-15px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+}
+
+.title-container{
+    animation:float 4s ease-in-out infinite;
+}
+.orange-btn:hover{
+    box-shadow:
+0 0 40px rgba(255,138,0,.8);
+
+transform:translateY(-8px);
+}
+.green-btn:hover{
+    box-shadow:
+0 0 40px rgba(45,190,96,.8);
+
+transform:translateY(-8px);
+}
+.quote{
+    margin-top:40px;
+    letter-spacing:3px;
+    color:#B0B0B0;
+    font-style:italic;
+}
+.collab-text {
+    color: #B0B0B0;
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+    margin-top: 10px;
+}
+
+.logo-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.logo-row img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.logo-row .x {
+    color: #ffffff;
+    font-size: 1.5rem;
+    opacity: 0.7;
+}
+.collab-text {
+    color: #B0B0B0;
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+    margin-top: 10px;
+}
+
+.logo-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.logo-row img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.logo-row .x {
+    color: #ffffff;
+    font-size: 1.5rem;
+    opacity: 0.7;
+}
+.partner-strip {
+  margin-top: 12px;
+  text-align: center;
+}
+
+.partner-strip span {
+  display: block;
+  font-size: 0.75rem;
+  letter-spacing: 2px;
+  color: rgba(255, 255, 255, 0.6);
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+
+.partner-strip .logos {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.partner-strip .logos img {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+  opacity: 0.9;
+}
+
+.partner-strip .x {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 1rem;
+}
